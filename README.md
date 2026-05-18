@@ -56,6 +56,8 @@ At the first sign of a cold: runny nose, blocked nose or catarrh, your aim is to
 
  10. Perform the procedure as close to bedtime as possible (with the exception of maybe the cough sweet) and use eucalyptus oil on pillows/bedding/skin at appropriate
 
+ 11. Wear a mask! If you have to go out in public, please consider others and prevent the unnecessary spreading of germs. Wash your hands regularly and avoid touching surfaces that may pass on your cold to other people. If you can, work from home. Cancel your plans. Don't be selfish and risk passing the cold onto other people.
+
 **DO NOT** Take more than 4 pseudoephedrine tablets in one day
 
 **DO NOT** Take pseudoephedrine tablets for longer than three days (although hopefully your cold will be gone by then anyway)
